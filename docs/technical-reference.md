@@ -268,4 +268,4 @@ EMTs act on their own cases; hospital users act on cases routed to their hospita
 
 ## License
 
-MIT. See [LICENSE](../LICENSE).
+All rights reserved. See [LICENSE](../LICENSE).
